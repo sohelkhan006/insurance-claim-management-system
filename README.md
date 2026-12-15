@@ -156,7 +156,7 @@ Update the database URL, username, and password according to your local MySQL se
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sohelkhan006/insurance-claim-management.git
+git clone https://github.com/sohelkhan006/insurance-claim-management-system.git
 ```
 
 ### 2. Open the Project
